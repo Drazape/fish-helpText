@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository has been merged into the [**fish-decorate**](https://github.com/Drazape/fish-decorate "Fish library that prettifies text in the terminal") monorepo.  
+> As such, it is no longer maintained here.
+
 # Description
 Fish library to generate formatted [ANSI](https://github.com/Drazape/SymP/blob/main/src/lib/arg/switch/indi/help-text.fish "formatting escape sequences for console output") help reference texts using an intuitive syntax
 

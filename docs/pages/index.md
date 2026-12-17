@@ -4,6 +4,10 @@ icon: lucide/house
 description: Home Page
 ---
 
+!!! warning "Merged into *fish-decorate*"
+    This repository has been merged into the [*fish-decorate*](https://github.com/Drazape/fish-decorate "Fish library that prettifies text in the terminal"){data-preview} monorepo and is no longer maintained here.
+    View the updated documentation at said [monorepo's pages](https://Drazape.github.io/fish-decorate/help-text/ "Help-text plugin documentation") 
+
 # Home
 Generate formatted console help reference texts. Primarily used by Fish programs.
 
